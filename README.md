@@ -14,30 +14,30 @@ the pass/fail status of every demo project across recent CI runs; the table
 below is the same matrix, embedded and updated by CI.
 
 <!-- matrix-report:start -->
-| project | [heavy #1](https://github.com/cavearr/demo-projects/actions/runs/47002632575) | [smoke #1](https://github.com/cavearr/demo-projects/actions/runs/46592700055) | pass rate |
-| --- | --- | --- | --- |
-| `blinky-digilent-arty` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730375) | 100% |
-| `blinky-digilent-basys-3` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730523) | 100% |
-| `blinky-digilent-zybo` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730427) | 100% |
-| `blinky-genesys2` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730381) | 100% |
-| `blinky-kc705` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730431) | 100% |
-| `blinky-qmtech` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730443) | 100% |
-| `blinky-stlv7325` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730409) | 100% |
-| `bscan-user1-alinx-ax7035b` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730500) | 100% |
-| `ddr3-test-arty-s7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730371) | 100% |
-| `dsp-test-arty-s7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730335) | 100% |
-| `litex-ddr-arty-s7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730442) | 100% |
-| `litex-ddr-enclustra-kx2` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730463) | 100% |
-| `litex-ddr-hdmi-enclustra-kx2` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730548) | 100% |
-| `litex-ddr-hdmi-stlv7325` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730541) | 100% |
-| `litex-ddr-hpcstore-k420t` | [✔](https://github.com/cavearr/demo-projects/actions/runs/47002632575/job/143908407269) | · | 100% |
-| `litex-ddr-kc705` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730543) | 100% |
-| `litex-ddr-qmtech-artix7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730456) | 100% |
-| `litex-ddr-qmtech-kintex7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730462) | 100% |
-| `litex-ddr-stlv7325` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730515) | 100% |
-| `litex-minimal-arty-s7` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730451) | 100% |
-| `litex-sata-alientek-davincipro` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730516) | 100% |
-| `picosoc` | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730487) | 100% |
+| project | [heavy #2](https://github.com/cavearr/demo-projects/actions/runs/47256694751) | [heavy #1](https://github.com/cavearr/demo-projects/actions/runs/47002632575) | [smoke #1](https://github.com/cavearr/demo-projects/actions/runs/46592700055) | pass rate |
+| --- | --- | --- | --- | --- |
+| `blinky-digilent-arty` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730375) | 100% |
+| `blinky-digilent-basys-3` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730523) | 100% |
+| `blinky-digilent-zybo` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730427) | 100% |
+| `blinky-genesys2` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730381) | 100% |
+| `blinky-kc705` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730431) | 100% |
+| `blinky-qmtech` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730443) | 100% |
+| `blinky-stlv7325` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730409) | 100% |
+| `bscan-user1-alinx-ax7035b` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730500) | 100% |
+| `ddr3-test-arty-s7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730371) | 100% |
+| `dsp-test-arty-s7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730335) | 100% |
+| `litex-ddr-arty-s7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730442) | 100% |
+| `litex-ddr-enclustra-kx2` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730463) | 100% |
+| `litex-ddr-hdmi-enclustra-kx2` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730548) | 100% |
+| `litex-ddr-hdmi-stlv7325` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730541) | 100% |
+| `litex-ddr-hpcstore-k420t` | [✔](https://github.com/cavearr/demo-projects/actions/runs/47256694751/job/144786104484) | [✔](https://github.com/cavearr/demo-projects/actions/runs/47002632575/job/143908407269) | · | 100% |
+| `litex-ddr-kc705` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730543) | 100% |
+| `litex-ddr-qmtech-artix7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730456) | 100% |
+| `litex-ddr-qmtech-kintex7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730462) | 100% |
+| `litex-ddr-stlv7325` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730515) | 100% |
+| `litex-minimal-arty-s7` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730451) | 100% |
+| `litex-sata-alientek-davincipro` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730516) | 100% |
+| `picosoc` | · | · | [✔](https://github.com/cavearr/demo-projects/actions/runs/46592700055/job/142463730487) | 100% |
 
 ✔ pass · ✖ fail · … running / cancelled · · not in run. Newest run left. Cells link to the workflow job.
 
